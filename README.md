@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Apex-run.PNG" alt="Apex Run 2026" width="340">
+  <img src="assets/images/Apex-run.PNG" alt="Apex Run 2026" width="340">
   <p><strong>National level marathon · Milagres College, Mangaluru · 10 May 2026</strong></p>
   <p>
     <a href="https://apexrun2026.in">apexrun2026.in</a> ·
@@ -14,7 +14,7 @@ Event site for Apex Run 2026: race info, galleries, route map, and a registratio
 that writes to a Google Sheet. Around 2,500 runners across 3K, 5K and 10K.
 
 No framework, no build step, nothing to install. Three files do everything —
-`index.html`, `style.css`, `script.js`. Clone it, serve the folder, edit, refresh.
+`index.html`, `assets/css/style.css`, `assets/js/script.js`. Clone it, serve the folder, edit, refresh.
 
 ```bash
 python3 -m http.server 8000

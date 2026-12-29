@@ -31,7 +31,7 @@ jobs:
 
           problems = []
 
-          for page in sorted(root.glob('*.html')):
+          for page in sorted(root.glob('*.html')) + sorted(root.glob('pages/*.html')):
               html = page.read_text(encoding='utf-8')
               ids  = set(re.findall(r'\bid="([^"]+)"', html))
 
@@ -62,7 +62,7 @@ jobs:
                       problems.append(f'{page}: "{path}" does not exist')
 
           # url(...) references inside the stylesheet
-          css_file = root / 'style.css'
+          css_file = root / 'assets/css' / 'style.css'
           if css_file.exists():
               css = css_file.read_text(encoding='utf-8')
               for ref in re.findall(r'url\(["\']?([^"\')]+)["\']?\)', css):
@@ -84,4 +84,4 @@ jobs:
           PY
 
       - name: Check the JavaScript parses
-        run: node --check script.js
+        run: node --check assets/js/script.js

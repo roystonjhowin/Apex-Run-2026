@@ -169,7 +169,7 @@ def main():
     missing, notes = [], []
 
     for name, (longest, _why) in TARGETS.items():
-        src = root / name
+        src = root / 'assets/images' / name
         if not src.exists():
             missing.append(name)
             continue

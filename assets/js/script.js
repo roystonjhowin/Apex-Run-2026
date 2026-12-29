@@ -937,9 +937,9 @@
     const utrGroup = $("#utrGroup");
 
     const qrMap = {
-      "3K":  { src: "qr-3k.jpeg",  text: "Scan and pay ₹250 for the 3K run" },
-      "5K":  { src: "qr-5k.jpeg",  text: "Scan and pay ₹350 for the 5K run" },
-      "10K": { src: "qr-10k.jpeg", text: "Scan and pay ₹450 for the 10K run" }
+      "3K":  { src: "assets/images/qr-3k.jpeg",  text: "Scan and pay ₹250 for the 3K run" },
+      "5K":  { src: "assets/images/qr-5k.jpeg",  text: "Scan and pay ₹350 for the 5K run" },
+      "10K": { src: "assets/images/qr-10k.jpeg", text: "Scan and pay ₹450 for the 10K run" }
     };
 
     $$('input[name="run"]').forEach(radio => {
